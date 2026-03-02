@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxe Salon</title>
+    <link rel="stylesheet" href="home.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="saloon/image/logo.png" class="logo-img" />
+        Luxe Salon
+      </div>
+      <ul class="nav-links">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="mem.html">Membership</a></li>
+      </ul>
+      <div
+        id="userProfile"
+        class="profile-container"
+        style="display: none; align-items: center; gap: 10px"
+      >
+        <span style="color: white">Hi, Sophia</span>
+        <img
+          src="saloon/image/profile1.png"
+          style="
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            border: 2px solid #ff3366;
+          "
+        />
+      </div>
+      <button class="login-btn">Login</button>
+    </nav>
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal-overlay">
+      <div class="modal-content">
+        <!-- SCREEN 1: Phone Input (Initial) -->
+        <div id="phoneScreen">
+          <div class="modal-header">
+            <img src="logo.png" alt="Luxe Salon Logo" class="modal-logo" />
+            <span>Luxe Salon</span>
+          </div>
+          <h2>World's Last Minute Orders</h2>
+          <p class="subtitle">Login or Sign Up</p>
+          <input
+            type="text"
+            id="phoneInput"
+            placeholder="Name / Phone Number"
+          />
+          <button id="continueBtn" class="continue-btn">Continue</button>
+        </div>
+
+        <!-- SCREEN 2: OTP Verification (Hidden by default) -->
+        <div id="otpScreen" style="display: none">
+          <div class="modal-header">
+            <img src="logo.png" alt="Luxe Salon Logo" class="modal-logo" />
+            <span>Luxe Salon</span>
+          </div>
+          <h2 class="serif-title">OTP VERIFICATION</h2>
+          <p>We have sent a verification code to</p>
+          <p id="displayPhone" style="font-weight: bold">+1 (555) 123-4567</p>
+
+          <div class="otp-container">
+            <div class="otp-box" data-value="2"></div>
+            <div class="otp-box" data-value="5"></div>
+            <div class="otp-box" data-value="6"></div>
+            <div class="otp-box" data-value="3"></div>
+          </div>
+
+          <button class="login-final-btn">Login</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Book Your Perfect Salon Appointment</h1>
+        <p>
+          Experience the ultimate in beauty and relaxation with our expert team
+          and luxurious treatments
+        </p>
+        <div class="cta-buttons">
+          <a href="book.html">
+            <button class="primary-btn">Book Appointment</button>
+          </a>
+          <a href="mem.html">
+            <button class="secondary-btn">Get Membership</button>
+          </a>
+        </div>
+      </div>
+    </header>
+    <section class="services-section">
+      <h2>Our Services</h2>
+      <div class="services-container">
+        <!-- Hair -->
+        <div class="service-card">
+          <div class="image-box">
+            <img src="saloon/image/haircut.png" alt="Hair Service" />
+          </div>
+          <p>Hair</p>
+        </div>
+        <!-- Facial -->
+        <div class="service-card">
+          <div class="image-box">
+            <img src="saloon/image/face-mask.png" alt="Facial Service" />
+          </div>
+          <p>Facial</p>
+        </div>
+        <!-- Spa -->
+        <div class="service-card">
+          <div class="image-box">
+            <img src="saloon/image/mediation.png" alt="Spa Service" />
+          </div>
+          <p>Spa</p>
+        </div>
+        <!-- Makeup -->
+        <div class="service-card">
+          <div class="image-box">
+            <img src="saloon/image/makeup.png" alt="Makeup Service" />
+          </div>
+          <p>Makeup</p>
+        </div>
+      </div>
+    </section>
+    <section class="why-choose-us">
+      <h2>Why Choose Us</h2>
+
+      <div class="features-grid">
+        <!-- Expert Stylists -->
+        <div class="feature-card">
+          <div class="icon">✂</div>
+          <h3>Expert Stylists</h3>
+          <p>
+            Our team of highly skilled stylists are passionate about creating
+            stunning looks tailored to your individual style.
+          </p>
+        </div>
+
+        <!-- Affordable Pricing -->
+        <div class="feature-card">
+          <div class="icon">$</div>
+          <h3>Affordable Pricing</h3>
+          <p>
+            We offer competitive pricing without compromising on quality,
+            ensuring you receive exceptional value.
+          </p>
+        </div>
+
+        <!-- Hygienic -->
+        <div class="feature-card">
+          <div class="icon">🛡️</div>
+          <h3>Hygienic</h3>
+          <p>
+            We maintain the highest standards of cleanliness and hygiene to
+            ensure a safe and comfortable experience.
+          </p>
+        </div>
+
+        <!-- Easy Booking -->
+        <div class="feature-card">
+          <div class="icon">📅</div>
+          <h3>Easy Booking</h3>
+          <p>
+            Our user-friendly online booking system makes it easy to schedule
+            your appointments at your convenience.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="testimonials-section">
+      <h2>Testimonials</h2>
+
+      <!-- Review Card -->
+      <div class="review-card">
+        <div class="user-info">
+          <img
+            src="saloon/image/profile1.png"
+            alt="Sophia Bennett"
+            class="avatar"
+          />
+          <div class="user-meta">
+            <strong>Sophia Bennett</strong>
+            <span>2 months ago</span>
+          </div>
+        </div>
+
+        <div class="stars">★★★★★</div>
+
+        <p class="review-text">
+          I had an amazing experience at Luxe Salon! The staff was incredibly
+          friendly and professional, and I absolutely loved my new haircut. I
+          highly recommend this salon to anyone looking for top-notch service
+          and a stylish, modern look.
+        </p>
+
+        <div class="review-actions">
+          <span>👍 10</span>
+          <span>👎 1</span>
+        </div>
+      </div>
+
+      <!-- Salon Interior Image -->
+      <div class="salon-image">
+        <img src="saloon/image/bg1.jpg" alt="Luxe Salon Interior" />
+      </div>
+    </section>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- Brand and Socials -->
+        <div class="footer-column brand-info">
+          <div class="footer-logo">
+            <img src="saloon/image/logo.png" alt="Luxe Salon Logo" />
+            <span class="brand-name">Luxe Salon</span>
+          </div>
+          <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook-f"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+            <a href="#"><i class="fa fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Terms & Policies -->
+        <div class="footer-column">
+          <h3>Terms & Policies</h3>
+          <ul>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h3>Home</h3>
+          <ul>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Membership</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <ul>
+            <li>(+234) 8089466435</li>
+            <li>agencycr@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <hr />
+        <p>Copyright, Luxe Salon 2022. All rights reserved.</p>
+      </div>
+    </footer>
+    <script>
+      // Get elements
+      const loginBtn = document.querySelector(".login-btn"); // Your navbar login button
+      const modal = document.getElementById("loginModal");
+
+      // Open modal on click
+      loginBtn.addEventListener("click", () => {
+        modal.style.display = "flex";
+      });
+
+      // Close modal when clicking outside of the pink box
+      window.addEventListener("click", (event) => {
+        if (event.target == modal) {
+          modal.style.display = "none";
+        }
+      });
+      const continueBtn = document.getElementById("continueBtn");
+      const phoneScreen = document.getElementById("phoneScreen");
+      const otpScreen = document.getElementById("otpScreen");
+      const otpBoxes = document.querySelectorAll(".otp-box");
+
+      // 1. Switch from Phone screen to OTP screen
+      continueBtn.addEventListener("click", () => {
+        phoneScreen.style.display = "none";
+        otpScreen.style.display = "block";
+      });
+
+      // 2. Double-click to display number
+      otpBoxes.forEach((box) => {
+        box.addEventListener("dblclick", () => {
+          // Get the value stored in the data-value attribute
+          const val = box.getAttribute("data-value");
+          box.innerText = val;
+
+          // Add a little "pop" effect
+          box.style.transform = "scale(1.1)";
+          setTimeout(() => (box.style.transform = "scale(1)"), 100);
+        });
+      });
+      const finalLoginBtn = document.querySelector(".login-final-btn");
+      const navLoginBtn = document.getElementById("navLoginBtn");
+      const userProfile = document.getElementById("userProfile");
+      const loginModal = document.getElementById("loginModal");
+
+      // When the final Login button inside the OTP screen is clicked
+      finalLoginBtn.addEventListener("click", () => {
+        // 1. Close the modal
+        loginModal.style.display = "none";
+
+        // 2. Remove (hide) the login button from navbar
+        navLoginBtn.style.display = "none";
+
+        // 3. Display the profile UI
+        userProfile.style.display = "flex";
+
+        // Optional: Add a small alert or toast notification
+        alert("Login Successful!");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxe Salon</title>
+    <link rel="stylesheet" href="home.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="mem.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="saloon/image/logo.png" class="logo-img" />
+        Luxe Salon
+      </div>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="mem.html" class="active">Membership</a></li>
+      </ul>
+      <div
+        id="userProfile"
+        class="profile-container"
+        style="display: block; align-items: center; gap: 10px"
+      >
+        <img
+          src="saloon/image/profile1.png"
+          style="width: 35px; height: 35px; border-radius: 50%"
+        />
+      </div>
+    </nav>
+    <section class="membership-page">
+      <!-- Hero Section -->
+      <div class="hero-section">
+        <div class="hero-content">
+          <h1>Become a Salon Member & Save More</h1>
+          <p>
+            Unlock exclusive benefits, significant discounts on all services,
+            and priority booking. Elevate your salon experience with our
+            membership plans.
+          </p>
+          <button class="btn-pink">Join Membership</button>
+        </div>
+      </div>
+
+      <!-- Membership Plans -->
+      <h2 class="section-title">Membership Plans</h2>
+      <div class="plans-container">
+        <!-- Silver Plan -->
+        <div class="plan-card silver">
+          <h3>Silver Plan - Monthly</h3>
+          <div class="price">$49 <span>/month</span></div>
+          <button class="select-btn">Select Plan</button>
+          <ul class="features">
+            <li><i class="fa fa-check"></i> 10% off bill services</li>
+            <li><i class="fa fa-check"></i> 1 free add-on service per month</li>
+            <li><i class="fa fa-check"></i> Priority booking</li>
+          </ul>
+        </div>
+
+        <!-- Gold Plan -->
+        <div class="plan-card gold popular">
+          <div class="badge">Most Popular</div>
+          <h3>Gold Plan - Quarterly</h3>
+          <div class="price">$129 <span>/quarter</span></div>
+          <button class="select-btn">Select Plan</button>
+          <ul class="features">
+            <li><i class="fa fa-check"></i> 15% off bill services</li>
+            <li>
+              <i class="fa fa-check"></i> 2 free add-on services per quarter
+            </li>
+            <li><i class="fa fa-check"></i> Priority booking</li>
+          </ul>
+        </div>
+
+        <!-- Platinum Plan -->
+        <div class="plan-card platinum">
+          <h3>Platinum Plan - Yearly</h3>
+          <div class="price">$399 <span>/year</span></div>
+          <button class="select-btn">Select Plan</button>
+          <ul class="features">
+            <li><i class="fa fa-check"></i> 20% off bill services</li>
+            <li><i class="fa fa-check"></i> 4 free add-on services per year</li>
+            <li><i class="fa fa-check"></i> Priority booking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="membership-details">
+      <!-- Plan Comparison Table -->
+      <h2 class="title">Plan Comparison</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr class="table-header">
+              <th>Benefit</th>
+              <th>Silver Plan</th>
+              <th>Gold Plan</th>
+              <th>Platinum Plan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Discount on Services</td>
+              <td>10%</td>
+              <td>15%</td>
+              <td>20%</td>
+            </tr>
+            <tr>
+              <td>Free Add-on Services</td>
+              <td>1 per month</td>
+              <td>2 per quarter</td>
+              <td>4 per year</td>
+            </tr>
+            <tr>
+              <td>Priority Booking</td>
+              <td>Included</td>
+              <td>Included</td>
+              <td>Included</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- How It Works Section -->
+      <h2 class="title">How Membership Works</h2>
+      <div class="steps-container">
+        <div class="step">
+          <i class="fa fa-hand-pointer-o icon"></i>
+          <div class="step-text">
+            <h3>Choose Your Plan</h3>
+            <p>
+              Select the membership plan that best suits your needs and
+              preferences.
+            </p>
+          </div>
+        </div>
+        <div class="step">
+          <i class="fa fa-credit-card icon"></i>
+          <div class="step-text">
+            <h3>Pay</h3>
+            <p>Complete the payment process to activate your membership.</p>
+          </div>
+        </div>
+        <div class="step">
+          <i class="fa fa-star-o icon"></i>
+          <div class="step-text">
+            <h3>Enjoy Benefits</h3>
+            <p>
+              Start enjoying exclusive discounts, free add-ons and priority
+              booking.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <h2 class="title">Frequently Asked Questions</h2>
+      <div class="faq-container">
+        <details>
+          <summary>
+            How long is my membership valid? <i class="fa fa-chevron-down"></i>
+          </summary>
+          <div class="content">
+            Your membership is valid for the duration of the plan selected
+            (Monthly, Quarterly, or Yearly).
+          </div>
+        </details>
+        <details>
+          <summary>
+            Can I cancel my membership? <i class="fa fa-chevron-down"></i>
+          </summary>
+          <div class="content">
+            Yes, you can cancel at any time through your profile settings.
+          </div>
+        </details>
+        <details>
+          <summary>
+            Do you offer refunds? <i class="fa fa-chevron-down"></i>
+          </summary>
+          <div class="content">
+            Refunds are subject to our terms of service and usage duration.
+          </div>
+        </details>
+        <details>
+          <summary>
+            What are the rules for using my membership benefits?
+            <i class="fa fa-chevron-down"></i>
+          </summary>
+          <div class="content">
+            Benefits are non-transferable and can only be used for the
+            registered member.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- Brand and Socials -->
+        <div class="footer-column brand-info">
+          <div class="footer-logo">
+            <img src="saloon/image/logo.png" alt="Luxe Salon Logo" />
+            <span class="brand-name">Luxe Salon</span>
+          </div>
+          <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook-f"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+            <a href="#"><i class="fa fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Terms & Policies -->
+        <div class="footer-column">
+          <h3>Terms & Policies</h3>
+          <ul>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h3>Home</h3>
+          <ul>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Membership</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <ul>
+            <li>(+234) 8089466435</li>
+            <li>agencycr@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <hr />
+        <p>Copyright, Luxe Salon 2022. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

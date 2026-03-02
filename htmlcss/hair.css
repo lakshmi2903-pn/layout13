@@ -1,0 +1,196 @@
+/* Hero Section */
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("saloon/image/bg1.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+.hero-content p {
+  max-width: 600px;
+  margin-bottom: 25px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn-pink {
+  background-color: #e91e63;
+  color: white;
+}
+.btn-white {
+  background-color: white;
+  color: #e91e63;
+  border: 2px solid white;
+}
+
+/* Main Container */
+.services-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #3b1d24; /* Dark Maroon from image */
+  padding: 40px 5%;
+  color: white;
+}
+
+/* Filter Section */
+.filter-section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+.filter-btns {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  background-color: white;
+  color: #333;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.filter-btn.active {
+  background-color: white;
+  font-weight: bold;
+}
+
+/* Services Grid */
+
+/* Center the "Our Services" title */
+.section-title {
+  text-align: center;
+  width: 100%;
+  margin: 40px 0;
+  font-size: 24px;
+}
+
+/* Fix the Grid to display items in a row instead of a column */
+.services-grid {
+  display: grid;
+  /* This creates 3 equal columns that adjust for screen size */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto; /* Centers the whole grid on the page */
+}
+
+/* Ensure cards take full width of their grid cell */
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers text under the image */
+  text-align: center;
+}
+
+.img-container {
+  width: 100%;
+  aspect-ratio: 1/1;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 15px;
+  background-color: #fff; /* Fallback */
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-card h4 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+.service-card p {
+  font-size: 12px;
+  color: #d1b8bc;
+  line-height: 1.4;
+}
+.reviews-section {
+  background-color: #3b1d24; /* Dark Maroon */
+  padding: 40px 20px;
+  color: white;
+  font-family: sans-serif;
+}
+
+.section-title {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.review-card {
+  margin-bottom: 40px;
+  max-width: 800px;
+}
+
+/* User Header */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.user-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-details h4 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.time-ago {
+  margin: 0;
+  font-size: 12px;
+  color: #a08a8e; /* Faded text for time */
+}
+
+/* Star Rating */
+.stars {
+  color: #ffc107; /* Gold/Yellow Stars */
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.fa-star-o {
+  color: #555; /* Grey for empty stars */
+}
+
+/* Review Content */
+.review-text {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #e0e0e0;
+}

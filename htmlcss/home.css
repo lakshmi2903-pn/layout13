@@ -1,0 +1,495 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background-color: #2c1a1a; /* Dark background color */
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #3d1a24;
+  color: white;
+}
+
+.logo,
+.logo-img {
+  display: flex;
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff3366;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+}
+
+.nav-links .active {
+  color: #ff3366;
+}
+
+.login-btn {
+  background-color: #ff3366;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Hero Section Styling */
+.hero {
+  height: 80vh;
+  margin: 20px;
+  border-radius: 15px;
+  background: url("saloon/image/bg1.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.primary-btn {
+  background-color: #ff3366;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  background-color: white;
+  color: #ff3366;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+.services-section {
+  background-color: #4a232c; /* Deep burgundy background */
+  padding: 60px 40px;
+  color: white;
+  font-family: "Arial", sans-serif;
+}
+
+.services-section h2 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.services-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+}
+
+.service-card {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.image-box {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* Keeps images square */
+  overflow: hidden;
+  border-radius: 12px; /* Rounded corners for the images */
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures images fill the square without stretching */
+}
+
+.service-card p {
+  font-size: 18px;
+  text-align: left;
+}
+.why-choose-us {
+  background-color: #4a232c; /* Deep burgundy background */
+  padding: 60px 40px;
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.why-choose-us h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.features-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.feature-card {
+  background-color: #fff9fa; /* Light off-white for cards */
+  color: #333;
+  padding: 30px;
+  border-radius: 12px;
+  flex: 1;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.icon {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.feature-card h3 {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.feature-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #a65d6c; /* Muted pink for the description text */
+}
+
+/* Responsive adjustment for tablets/phones */
+@media (max-width: 768px) {
+  .features-grid {
+    flex-direction: column;
+  }
+}
+.testimonials-section {
+  background-color: #4a232c;
+  padding: 40px;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.testimonials-section h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+/* Review Card Styling */
+.review-card {
+  background-color: #fff9fa;
+  color: #333;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-meta strong {
+  font-size: 14px;
+}
+.user-meta span {
+  font-size: 12px;
+  color: #888;
+}
+
+.stars {
+  color: #ff3366; /* Pink stars */
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.review-text {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.review-actions {
+  font-size: 13px;
+  color: #666;
+  display: flex;
+  gap: 15px;
+}
+
+/* Interior Image */
+.salon-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.site-footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 60px 80px 30px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-column {
+  flex: 1;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.brand-name {
+  color: #ff3366; /* Matching pink logo color */
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.footer-column h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #cccccc;
+}
+
+.footer-column ul li a {
+  color: #cccccc;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  text-align: center;
+}
+
+.footer-bottom hr {
+  border: 0;
+  border-top: 1px solid #333;
+  margin-bottom: 20px;
+}
+
+.footer-bottom p {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .footer-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-logo {
+    justify-content: center;
+  }
+  .social-icons {
+    justify-content: center;
+  }
+}
+/* Modal Overlay (Background Dim) */
+.modal-overlay {
+  display: none; /* Hidden by default */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Modal Box */
+.modal-content {
+  background-color: #e68fa3; /* The pink background from your image */
+  width: 90%;
+  max-width: 600px;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  font-family: "Serif", sans-serif;
+}
+
+.modal-header {
+  color: #d11d53;
+  font-weight: bold;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.modal-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+/* Input Styling */
+.input-group input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #d11d53;
+  border-radius: 15px;
+  background: transparent;
+  margin-bottom: 30px;
+  outline: none;
+}
+
+/* Button Styling */
+.continue-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #d11d53;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.serif-title {
+  font-family: "Playfair Display", serif; /* Use a serif font for that look */
+  letter-spacing: 2px;
+  margin-top: 20px;
+}
+
+.otp-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.otp-box {
+  width: 50px;
+  height: 60px;
+  background: white;
+  border: 2px solid #00a884; /* Greenish border from image */
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.login-final-btn {
+  background-color: #e91e63;
+  color: white;
+  width: 60%;
+  padding: 15px;
+  border: none;
+  border-radius: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.profile-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.user-name {
+  color: white;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.nav-avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid #ff3366; /* Pink border to match theme */
+  object-fit: cover;
+}

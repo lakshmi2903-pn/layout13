@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxe Salon</title>
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="book.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="hair.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="saloon/image/logo.png" class="logo-img" />
+        Luxe Salon
+      </div>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="mem.html" class="active">Membership</a></li>
+      </ul>
+      <div
+        id="userProfile"
+        class="profile-container"
+        style="display: block; align-items: center; gap: 10px"
+      >
+        <img
+          src="saloon/image/profile1.png"
+          style="width: 35px; height: 35px; border-radius: 50%"
+        />
+      </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Hair Cut & Hair Care Services</h1>
+        <p>
+          Experience the latest trends and professional styling with our expert
+          team. Book your appointment today for a fresh new look.
+        </p>
+        <div class="hero-btns">
+          <a href="book.html">
+            <button class="btn-pink">Book Appointment</button>
+          </a>
+          <a href="mem.html">
+            <button class="btn-white">Get Membership</button>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Services Section -->
+    <main class="services-container">
+      <div class="filter-section">
+        <h3>Filter Services</h3>
+        <div class="filter-btns">
+          <button class="filter-btn active">Women</button>
+          <button class="filter-btn">Men</button>
+          <button class="filter-btn">Kids</button>
+        </div>
+      </div>
+
+      <h2 class="section-title">Our Services</h2>
+      <div class="services-grid">
+        <!-- Service Card 1 -->
+        <div class="service-card">
+          <div class="img-container">
+            <img src="saloon/image/hair1.png" alt="Women's Hair Cut" />
+          </div>
+          <h4>Women's Hair Cut</h4>
+          <p>Trendy cuts tailored to your style</p>
+        </div>
+        <!-- Service Card 2 -->
+        <div class="service-card">
+          <div class="img-container">
+            <img src="saloon/image/hair2.png" alt="Men's Hair Cut" />
+          </div>
+          <h4>Men's Hair Cut</h4>
+          <p>Precision cuts for a sharp look</p>
+        </div>
+        <!-- Service Card 3 -->
+        <div class="service-card">
+          <div class="img-container">
+            <img src="saloon/image/hair3.png" alt="Kids Hair Cut" />
+          </div>
+          <h4>Kids Hair Cut</h4>
+          <p>Fun and safe cuts for the little ones</p>
+        </div>
+        <!-- Add more cards as needed -->
+      </div>
+    </main>
+    <section class="stylist-container">
+      <h2 class="section-title">Featured Stylists</h2>
+      <div class="grid-layout">
+        <!-- Stylist 1 -->
+        <div class="card stylist-card">
+          <img
+            src="saloon/image/profile1.png"
+            alt="Sophia Bennett"
+            class="circle-img"
+          />
+          <h3>Sophia Bennett</h3>
+          <p>Specializes in women's cuts and styling</p>
+        </div>
+        <!-- Stylist 2 -->
+        <div class="card stylist-card">
+          <img
+            src="saloon/image/profile2.png"
+            alt="Ethan Carter"
+            class="circle-img"
+          />
+          <h3>Ethan Carter</h3>
+          <p>Expert in men's grooming and trends</p>
+        </div>
+        <!-- Stylist 3 -->
+        <div class="card stylist-card">
+          <img
+            src="saloon/image/profile3.png"
+            alt="Olivia Harper"
+            class="circle-img"
+          />
+          <h3>Olivia Harper</h3>
+          <p>Coloring and treatment specialist</p>
+        </div>
+      </div>
+
+      <h2 class="section-title">Popular Hairstyles</h2>
+      <div class="grid-layout">
+        <!-- Style 1 -->
+        <div class="card style-card">
+          <img src="saloon/image/bob.png" alt="Bob Cut" class="square-img" />
+          <h3>Bob Cut</h3>
+        </div>
+        <!-- Style 2 -->
+        <div class="card style-card">
+          <img
+            src="saloon/image/layered.png"
+            alt="Layered Hair"
+            class="square-img"
+          />
+          <h3>Layered Hair</h3>
+        </div>
+        <!-- Style 3 -->
+        <div class="card style-card">
+          <img
+            src="saloon/image/piexe.png"
+            alt="Pixie Cut"
+            class="square-img"
+          />
+          <h3>Pixie Cut</h3>
+        </div>
+      </div>
+    </section>
+    <section class="reviews-section">
+      <h2 class="section-title">Customer Reviews</h2>
+
+      <!-- Review 1 -->
+      <div class="review-card">
+        <div class="user-info">
+          <img src="user1.png" alt="Ava Thompson" class="user-img" />
+          <div class="user-details">
+            <h4>Ava Thompson</h4>
+            <p class="time-ago">1 month ago</p>
+          </div>
+        </div>
+        <div class="stars">
+          <i class="fa fa-star"></i><i class="fa fa-star"></i
+          ><i class="fa fa-star"></i><i class="fa fa-star"></i
+          ><i class="fa fa-star"></i>
+        </div>
+        <p class="review-text">
+          Sophia gave me the best haircut I've ever had! She really understood
+          what I wanted and the result was amazing.
+        </p>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="review-card">
+        <div class="user-info">
+          <img src="user2.png" alt="Liam Davis" class="user-img" />
+          <div class="user-details">
+            <h4>Liam Davis</h4>
+            <p class="time-ago">2 months ago</p>
+          </div>
+        </div>
+        <div class="stars">
+          <i class="fa fa-star"></i><i class="fa fa-star"></i
+          ><i class="fa fa-star"></i><i class="fa fa-star"></i
+          ><i class="fa fa-star-o"></i>
+        </div>
+        <p class="review-text">
+          Ethan is a great stylist. He gave me a stylish and modern haircut, but
+          it was a bit pricey.
+        </p>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="review-card">
+        <div class="user-info">
+          <img src="user3.png" alt="Chloe Wilson" class="user-img" />
+          <div class="user-details">
+            <h4>Chloe Wilson</h4>
+            <p class="time-ago">5 months ago</p>
+          </div>
+        </div>
+        <div class="stars">
+          <i class="fa fa-star"></i><i class="fa fa-star"></i
+          ><i class="fa fa-star"></i><i class="fa fa-star"></i
+          ><i class="fa fa-star"></i>
+        </div>
+        <p class="review-text">
+          Olivia transformed my hair with a beautiful color treatment. I highly
+          recommend her!
+        </p>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Section -->
+
+    <div class="cta-section">
+      <h1>Book Your Perfect Salon Appointment</h1>
+      <p>
+        Experience the ultimate in beauty and relaxation with our expert team
+        and luxurious treatments.
+      </p>
+      <div class="btn-group">
+        <a href="book.html">
+          <button class="btn-pink">Book Appointment</button>
+        </a>
+        <a href="mem.html">
+          <button class="btn-white">Get Membership</button>
+        </a>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <!-- Brand and Socials -->
+        <div class="footer-column brand-info">
+          <div class="footer-logo">
+            <img src="saloon/image/logo.png" alt="Luxe Salon Logo" />
+            <span class="brand-name">Luxe Salon</span>
+          </div>
+          <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook-f"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+            <a href="#"><i class="fa fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Terms & Policies -->
+        <div class="footer-column">
+          <h3>Terms & Policies</h3>
+          <ul>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h3>Home</h3>
+          <ul>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Membership</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <ul>
+            <li>(+234) 8089466435</li>
+            <li>agencycr@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <hr />
+        <p>Copyright, Luxe Salon 2022. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
